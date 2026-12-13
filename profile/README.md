@@ -1,8 +1,12 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/yakmeogeotgae/.github/main/profile/hero.png" width="100%" alt="약먹었개: 반려동물의 약 복용을 가족이 함께 기록해요">
+<a href="https://yakmeogeotgae.github.io/wiki/"><img src="https://raw.githubusercontent.com/yakmeogeotgae/.github/main/profile/hero.png" width="100%" alt="약먹었개: 반려동물의 약 복용을 가족이 함께 기록해요"></a>
 
 **강아지도 고양이도, 약 복용을 가족이 함께 기록해요.**
+
+2027년 1월 출시 예정
+
+### [서비스 소개 보러 가기 →](https://yakmeogeotgae.github.io/wiki/)
 
 </div>
 
@@ -71,7 +75,7 @@
 
 ## 저장소
 
-개발 중이에요.
+2027년 1월 출시 예정이에요. 지금 만들고 있어요.
 
 | 저장소 | 내용 | 기술 |
 |---|---|---|
