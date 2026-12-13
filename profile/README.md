@@ -77,4 +77,4 @@
 |---|---|---|
 | [app](https://github.com/yakmeogeotgae/app) | iOS·Android 앱 | SwiftUI · Jetpack Compose |
 | [backend](https://github.com/yakmeogeotgae/backend) | API 서버 | Java 25 · Spring Boot 4 |
-| [wiki](https://github.com/yakmeogeotgae/wiki) | 서비스가 무엇을 하는지 정하는 곳 | VitePress |
+| [wiki](https://yakmeogeotgae.github.io/wiki/) | 서비스가 무엇을 하는지 정하는 곳 | VitePress |
